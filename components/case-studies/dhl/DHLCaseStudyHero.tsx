@@ -23,7 +23,7 @@ const statistics = [
 const metaRows = [
   { label: "CLIENT", value: "DHL Global Forwarding" },
   { label: "ROLE", value: "Head of Design" },
-  { label: "YEARS", value: "2018 — present" },
+  { label: "YEARS", value: "2018 — 2026" },
   { label: "SCOPE", value: "Strategy · Research · Design System" },
 ] as const;
 

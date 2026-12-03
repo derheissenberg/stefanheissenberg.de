@@ -130,12 +130,12 @@ const personJsonLd = {
   familyName: "Heißenberg",
   url: baseUrl,
   image: `${baseUrl}${heroImagePath}`,
-  jobTitle: "Head of Design",
+  jobTitle: "Principal Product Designer",
   description:
-    "Product and design leadership across fifteen years — from startup to enterprise. Currently Head of Design at DHL Global Forwarding, reporting to the VP of Product.",
+    "Product and design leadership across fifteen years — from startup to enterprise. Currently Principal Product Designer at Cofinpro, helping a large German bank relaunch its platform. Before that, six years as Head of Design at DHL Global Forwarding, reporting to the VP of Product.",
   worksFor: {
     "@type": "Organization",
-    name: "DHL Global Forwarding",
+    name: "Cofinpro AG",
   },
   address: {
     "@type": "PostalAddress",
@@ -202,15 +202,15 @@ const faqJsonLd = {
       name: "Who is Stefan Heißenberg?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Stefan Heißenberg is Head of Design at DHL Global Forwarding, based in Cologne, Germany. He has fifteen years of experience building digital products across agencies, consulting, startups, and enterprise. He reports to the VP of Product and leads a distributed design team across EMEA.",
+        text: "Stefan Heißenberg is a Principal Product Designer at Cofinpro, based in Cologne, Germany, helping a large German bank relaunch its platform. He has fifteen years of experience building digital products across agencies, consulting, startups, and enterprise. From 2020 to 2026 he was Head of Design at DHL Global Forwarding, reporting to the VP of Product and leading a distributed design team across EMEA.",
       },
     },
     {
       "@type": "Question",
-      name: "What does Stefan Heißenberg do at DHL?",
+      name: "What did Stefan Heißenberg do at DHL?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Stefan leads experience design for myDHLi, DHL Global Forwarding's central B2B portal serving 22,000+ enterprise customers across 50+ countries. He owns product tracks alongside leading the distributed design team across EMEA, reporting to the VP of Product. He built the research infrastructure from scratch and shifted the platform from stakeholder-driven to evidence-driven decision making.",
+        text: "From 2020 to 2026, Stefan led experience design for myDHLi, DHL Global Forwarding's central B2B portal serving 22,000+ enterprise customers across 50+ countries. He owned product tracks alongside leading the distributed design team across EMEA, reporting to the VP of Product. He built the research infrastructure from scratch and shifted the platform from stakeholder-driven to evidence-driven decision making.",
       },
     },
     {

@@ -39,7 +39,7 @@ export function CvAboutSection() {
             </p>
             <p className="cs-body mt-[18px] text-[18px] leading-[1.6] text-white/85">
               From there I designed the initial concept for{" "}
-              <em className="not-italic font-[500] text-[var(--accent-cyan-300)]">myDHLi</em> — DHL Global Forwarding&apos;s central B2B portal. What started as a concept became the platform I&apos;ve shaped for six years, reporting to the VP of Product, owning product tracks alongside leading the design team. I built research infrastructure where none existed and wired it into how we ship.
+              <em className="not-italic font-[500] text-[var(--accent-cyan-300)]">myDHLi</em> — DHL Global Forwarding&apos;s central B2B portal. What started as a concept became the platform I shaped for six years, reporting to the VP of Product, owning product tracks alongside leading the design team. I built research infrastructure where none existed and wired it into how we shipped. Today I&apos;m a Principal Product Designer at Cofinpro, helping a large German bank relaunch its platform.
             </p>
           </div>
 

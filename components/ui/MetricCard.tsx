@@ -29,6 +29,7 @@
 
 "use client";
 
+import { useEffect, useState } from "react";
 import { useInView } from "react-intersection-observer";
 import CountUp from "react-countup";
 import { GlowCard } from "./GlowCard";
@@ -59,6 +60,13 @@ export function MetricCard({ value, label, color, delay = 0, size = "default", d
     triggerOnce: true,
     threshold: 0.1,
   });
+
+  // 2026-12-03: the server HTML used to contain "0" for every card, so crawlers, link
+  // previews, LLM fetchers and no-JS visitors read "0 hours Claude Code". The server
+  // render (and the first client render, so hydration matches) now carries the REAL
+  // value; only after mount does the card drop to 0 and wait to count up in view.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
 
   // LEARNING: Conditional gradient classes based on color prop
   // Blue-cyan gradient: cyan → blue → cyan (creates smooth loop)
@@ -252,8 +260,8 @@ export function MetricCard({ value, label, color, delay = 0, size = "default", d
               }}
             />
           ) : (
-            // LEARNING: Show 0 before animation starts (or final value if you prefer)
-            <span>0</span>
+            // Server/no-JS: the real number. Client, before scrolling into view: 0.
+            <span>{mounted ? "0" : value.slice(prefix.length, value.length - suffix.length)}</span>
           )}
           {/* LEARNING: Render suffix at smaller size if it exists */}
           {suffix && (

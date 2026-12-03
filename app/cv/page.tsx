@@ -39,7 +39,7 @@ import {
 
 const cvTitle = "CV — Stefan Heißenberg · Head of Design";
 const cvDescription =
-  "Head of Design at DHL Global Forwarding. Senior product & UX design leader with fifteen years across agency, consulting, startup, and enterprise.";
+  "Principal Product Designer at Cofinpro, previously six years Head of Design at DHL Global Forwarding. Senior product & UX design leader with fifteen years across agency, consulting, startup, and enterprise.";
 const ogImage = "https://www.stefanheissenberg.de/images/og-image-stefan-heissenberg.png";
 
 export const metadata: Metadata = {
@@ -99,13 +99,13 @@ const profilePageJsonLd = {
     url: "https://www.stefanheissenberg.de",
     image:
       "https://www.stefanheissenberg.de/images/hero-portrait-strategic-ux-design-stefan_heissenberg-desktop.png",
-    jobTitle: "Head of Design",
+    jobTitle: "Principal Product Designer",
     description:
-      "Senior product & design leader with fifteen years across agency, consulting, startup, and enterprise. Currently Head of Design at DHL Global Forwarding, reporting to the VP of Product.",
+      "Senior product & design leader with fifteen years across agency, consulting, startup, and enterprise. Currently Principal Product Designer at Cofinpro, helping a large German bank relaunch its platform. Before that, six years as Head of Design at DHL Global Forwarding, reporting to the VP of Product.",
     worksFor: {
       "@type": "Organization",
-      name: "DHL Global Forwarding",
-      url: "https://www.dhl.com",
+      name: "Cofinpro AG",
+      url: "https://www.cofinpro.de",
     },
     address: {
       "@type": "PostalAddress",

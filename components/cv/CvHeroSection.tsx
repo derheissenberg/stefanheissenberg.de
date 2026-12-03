@@ -111,8 +111,10 @@ export function CvHeroSection() {
             style={{ fontFamily: "var(--font-outfit), system-ui, sans-serif", fontWeight: 400 }}
           >
             Senior product &amp; design leader with fifteen years across
-            agency, consulting, startup, and enterprise. Currently Head of
-            Design at DHL, shaping myDHLi — our main enterprise B2B portal.
+            agency, consulting, startup, and enterprise. Currently Principal
+            Product Designer at Cofinpro, helping a large German bank relaunch
+            its platform. Before that, six years as Head of Design at DHL,
+            shaping myDHLi, its main enterprise B2B portal.
           </p>
 
           {/* CTA row */}

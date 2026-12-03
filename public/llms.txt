@@ -1,6 +1,6 @@
 # Stefan Heißenberg
 
-> Senior product & UX design leader. Head of Design at DHL Global Forwarding. Fifteen years across agency, consulting, startup, and enterprise. Based in Cologne, Germany.
+> Senior product & UX design leader. Principal Product Designer at Cofinpro; previously Head of Design at DHL Global Forwarding (2020–2026). Fifteen years across agency, consulting, startup, and enterprise. Based in Cologne, Germany.
 
 ## Canonical CV
 
@@ -8,14 +8,20 @@
 
 ## About
 
-Stefan Heißenberg is Head of Design at DHL Global Forwarding, reporting to the VP of Product. He leads design for myDHLi, DHL Global Forwarding's central B2B portal, and has fifteen years of experience across agency, consulting, freelance, startup, and enterprise roles.
+Stefan Heißenberg is a Principal Product Designer at Cofinpro, a consultancy for banks and fintechs, where he helps a large German bank relaunch its platform. From 2020 to 2026 he was Head of Design at DHL Global Forwarding, reporting to the VP of Product, and led design for myDHLi, DHL Global Forwarding's central B2B portal. He has fifteen years of experience across agency, consulting, freelance, startup, and enterprise roles.
 
 ## Current Role
 
+- **Position**: Principal Product Designer
+- **Company**: Cofinpro AG (since October 2026), Frankfurt · Hybrid
+- **Scope**: Platform relaunch for a large German bank — AI design ops, UX strategy, and product design for humans and agents
+
+## Previous Role
+
 - **Position**: Head of Design
-- **Company**: DHL Global Forwarding (since April 2020)
+- **Company**: DHL Global Forwarding (April 2020 – August 2026)
 - **Scope**: Design leadership for myDHLi — quoting, booking, tracking, and documentation across air, ocean, road, and rail
-- **Reports to**: VP of Product
+- **Reported to**: VP of Product
 - **Focus areas**: Product strategy, design leadership, CX strategy, product discovery, design systems, user research, behavioral analytics
 
 ## Key Metrics (from CV page)
@@ -28,7 +34,8 @@ Stefan Heißenberg is Head of Design at DHL Global Forwarding, reporting to the 
 
 ## Professional Experience
 
-- **DHL Global Forwarding** — Head of Design (2020–present) · myDHLi central B2B portal
+- **Cofinpro AG** — Principal Product Designer (2026–present) · Platform relaunch for a large German bank
+- **DHL Global Forwarding** — Head of Design (2020–2026) · myDHLi central B2B portal
 - **Saloodo!** — Lead UX Designer, founding designer (2018–2020) · DHL logistics marketplace
 - **sunzinet AG** — Senior UX Consultant (2016–2018) · OBI Next bathroom planner sprint, enterprise clients
 - **antwerpes ag** — Designer (2014–2016) · Healthcare and pharma

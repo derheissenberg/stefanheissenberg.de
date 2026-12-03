@@ -6,7 +6,7 @@
  * - Content faithfully sourced from cv-web.html
  * - Guardrails applied: DHL reports to VP of Product; Saloodo = founding designer (not founder)
  * - Bayer and other pharma clients listed under antwerpes chapter
- * - 7 chapters: DHL, Saloodo, sunzinet, antwerpes, Freelance, Earlier (LERROS), Earlier (insuro)
+ * - 8 chapters: Cofinpro, DHL, Saloodo, sunzinet, antwerpes, Freelance, Earlier (LERROS), Earlier (insuro)
  *   — "Earlier roles" combines the two early-career positions in one entry
  * - copy[] uses plain strings; <em> emphasis is encoded as JSX in CvTimelineRow
  */
@@ -15,10 +15,25 @@ import type { CvExperienceEntry } from "@/types/cv";
 
 export const CV_EXPERIENCE: CvExperienceEntry[] = [
   {
+    // Source of truth: stefan-hq 60-skills/apply/skill/cv-current-role.json (LinkedIn final, 2026-12-01)
+    id: "cofinpro",
+    yearStart: "2026",
+    yearEnd: "Now",
+    duration: "Oct 2026 →",
+    location: "Frankfurt · Hybrid",
+    role: "Principal Product ",
+    roleHighlight: "Designer",
+    company: "Cofinpro AG",
+    companySub: "Consultancy for banks and fintechs",
+    copy: [
+      "Cofinpro is a consultancy for banks and fintechs. I'm helping a large German bank relaunch its platform, with AI design ops, UX strategy and product design for humans and agents.",
+    ],
+  },
+  {
     id: "dhl",
     yearStart: "2020",
-    yearEnd: "Now",
-    duration: "6 yr 2 mo · Apr 2020 →",
+    yearEnd: "2026",
+    duration: "6 yr 5 mo · Apr 2020 → Aug 2026",
     location: "Bonn · Remote · EMEA",
     role: "Head of ",
     roleHighlight: "Design",
@@ -26,7 +41,7 @@ export const CV_EXPERIENCE: CvExperienceEntry[] = [
     companySub: "myDHLi · Central B2B Portal",
     copy: [
       "At myDHLi I started as the concept author while still at Saloodo! — then moved over to lead it full-time. What began on a Figma canvas became DHL Global Forwarding's central B2B portal: every touchpoint from quoting and booking to tracking and documentation across air, ocean, road, and rail.",
-      "Six years fully remote with the team. Built research infrastructure from zero — user testing, product analytics, qualitative research. Reporting to the VP of Product, I own product tracks alongside leading the design team. One example — we cut customer onboarding from 10–12 days to under 24 hours.",
+      "Six years fully remote with the team. Built research infrastructure from zero — user testing, product analytics, qualitative research. Reporting to the VP of Product, I owned product tracks alongside leading the design team. One example — we cut customer onboarding from 10–12 days to under 24 hours.",
     ],
     ministrip: [
       { value: "22k+", label: "Enterprise customers" },

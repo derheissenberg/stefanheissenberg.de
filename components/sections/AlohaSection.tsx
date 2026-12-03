@@ -93,8 +93,9 @@ export function AlohaSection() {
           </p>
           <p>
             From there I designed the initial concept for myDHLi. What started as a concept became the platform
-            I&apos;ve shaped for six years as Head of Design, reporting to the VP of Product, owning product
-            tracks alongside leading the distributed design team across EMEA.
+            I shaped for six years as Head of Design, reporting to the VP of Product, owning product
+            tracks alongside leading the distributed design team across EMEA. Today I&apos;m a Principal Product
+            Designer at Cofinpro, helping a large German bank relaunch its platform.
           </p>
         </div>
         <p className="mt-8 text-lg text-[var(--foreground)]/90">

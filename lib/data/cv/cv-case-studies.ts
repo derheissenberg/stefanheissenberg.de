@@ -15,7 +15,7 @@ export const CV_CASE_STUDIES: CvCaseStudy[] = [
     imageSrc: "/images/mydhli/Dashboard-collage.png",
     imageAlt:
       "myDHLi B2B portal dashboard on desktop, tablet, and mobile — enterprise UX design, design systems, and product leadership by Stefan Heißenberg at DHL Global Forwarding",
-    kicker: "DHL Global Forwarding · 2020 — Present",
+    kicker: "DHL Global Forwarding · 2020 — 2026",
     title: "Building the ",
     titleHighlight: "central B2B portal",
     description:
